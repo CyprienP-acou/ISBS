@@ -1,0 +1,519 @@
+event_id;record_name;original_recording_id;wav_file;txt_file;date;date_original;duration_s;sampling_rate_hz;author;location;species;n_individuals;sound_type;source_dataset
+1;51041C01_1;51041C01;51041C01_1.wav;51041C01_1.txt;06/04/1951;6-Apr-1951;0.278;30000;WES;Biscayne Bay, Florida;Tursiops truncatus;2+;"Stationary;Impulse";Watkins
+2;51041C01_2;51041C01;51041C01_2.wav;51041C01_2.txt;06/04/1951;6-Apr-1951;0.15;30000;WES;Biscayne Bay, Florida;Tursiops truncatus;2+;Harmonic;Watkins
+3;51041C01_3;51041C01;51041C01_3.wav;51041C01_3.txt;06/04/1951;6-Apr-1951;0.123;30000;WES;Biscayne Bay, Florida;Tursiops truncatus;2+;Harmonic;Watkins
+4;51041C01_4;51041C01;51041C01_4.wav;51041C01_4.txt;06/04/1951;6-Apr-1951;0.13;30000;WES;Biscayne Bay, Florida;Tursiops truncatus;2+;Harmonic;Watkins
+5;51041C01_5;51041C01;51041C01_5.wav;51041C01_5.txt;06/04/1951;6-Apr-1951;0.116;30000;WES;Biscayne Bay, Florida;Tursiops truncatus;2+;Harmonic;Watkins
+6;51041C01_6;51041C01;51041C01_6.wav;51041C01_6.txt;06/04/1951;6-Apr-1951;0.086;30000;WES;Biscayne Bay, Florida;Tursiops truncatus;2+;Harmonic;Watkins
+7;55113002_1;55113002;55113002_1.wav;55113002_1.txt;30/04/1953;30-Apr-1953;1.352;14900;Frank Watlington;St. David's Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+8;55113002_2;55113002;55113002_2.wav;55113002_2.txt;30/04/1953;30-Apr-1953;1.716;14900;Frank Watlington;St. David's Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+9;55113002_3;55113002;55113002_3.wav;55113002_3.txt;30/04/1953;30-Apr-1953;0.906;14900;Frank Watlington;St. David's Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+10;55113003_1;55113003;55113003_1.wav;55113003_1.txt;30/04/1953;30-Apr-1953;1.42;14900;Frank Watlington;St. David's Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+11;55113003_2;55113003;55113003_2.wav;55113003_2.txt;30/04/1953;30-Apr-1953;0.813;14900;Frank Watlington;St. David's Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+12;55113003_3;55113003;55113003_3.wav;55113003_3.txt;30/04/1953;30-Apr-1953;0.75;14900;Frank Watlington;St. David's Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+13;55113004_1;55113004;55113004_1.wav;55113004_1.txt;30/04/1953;30-Apr-1953;1.253;14900;Frank Watlington;St. David's Island, Bermuda;Megaptera novaeangliae;2;Harmonic;Watkins
+14;55113004_2;55113004;55113004_2.wav;55113004_2.txt;30/04/1953;30-Apr-1953;0.828;14900;Frank Watlington;St. David's Island, Bermuda;Megaptera novaeangliae;2;Harmonic;Watkins
+15;55113004_3;55113004;55113004_3.wav;55113004_3.txt;30/04/1953;30-Apr-1953;1.671;14900;Frank Watlington;St. David's Island, Bermuda;Megaptera novaeangliae;2;Harmonic;Watkins
+16;55113004_4;55113004;55113004_4.wav;55113004_4.txt;30/04/1953;30-Apr-1953;0.887;14900;Frank Watlington;St. David's Island, Bermuda;Megaptera novaeangliae;2;Harmonic;Watkins
+17;56006001;56006001;56006001.wav;56006001.txt;31/03/1956;31-mars-56;0.974;60600;WES;Top Deck at Marine Land of the Pacific, San Diego, California;Tursiops truncatus;1;Harmonic;Watkins
+18;56006002;56006002;56006002.wav;56006002.txt;31/03/1956;31-mars-56;1.218;60600;WES;Top Deck at Marine Land of the Pacific, San Diego, California;Tursiops truncatus;1;Harmonic;Watkins
+19;56006003;56006003;56006003.wav;56006003.txt;31/03/1956;31-mars-56;1.171;60600;WES;Top Deck at Marine Land of the Pacific, San Diego, California;Tursiops truncatus;1;"Stationary;Harmonic";Watkins
+20;56006004;56006004;56006004.wav;56006004.txt;31/03/1956;31-mars-56;1.227;60600;WES;Top Deck at Marine Land of the Pacific, San Diego, California;Tursiops truncatus;1;"Stationary;Harmonic";Watkins
+21;56006005;56006005;56006005.wav;56006005.txt;31/03/1956;31-mars-56;1.171;60600;WES;Top Deck at Marine Land of the Pacific, San Diego, California;Tursiops truncatus;1;"Stationary;Harmonic";Watkins
+22;56006006;56006006;56006006.wav;56006006.txt;31/03/1956;31-mars-56;1.096;60600;WES;Top Deck at Marine Land of the Pacific, San Diego, California;Tursiops truncatus;1;"Stationary;Harmonic";Watkins
+23;5600600A;5600600A;5600600A.wav;5600600A.txt;31/03/1956;31-mars-56;1.18;60600;WES;Top Deck at Marine Land of the Pacific, San Diego, California;Tursiops truncatus;1;Harmonic;Watkins
+24;5600600B;5600600B;5600600B.wav;5600600B.txt;31/03/1956;31-mars-56;1.452;60600;WES;Top Deck at Marine Land of the Pacific, San Diego, California;Tursiops truncatus;1;Harmonic;Watkins
+25;5600600D;5600600D;5600600D.wav;5600600D.txt;31/03/1956;31-mars-56;0.768;60600;WES;Top Deck at Marine Land of the Pacific, San Diego, California;Tursiops truncatus;1;Harmonic;Watkins
+26;5600600E;5600600E;5600600E.wav;5600600E.txt;31/03/1956;31-mars-56;1.012;60600;WES;Top Deck at Marine Land of the Pacific, San Diego, California;Tursiops truncatus;1;Harmonic;Watkins
+27;60026001;60026001;60026001.wav;60026001.txt;21/12/1960;21-Dec-1960;0.953;40960;WAW;80 mi. south of Martha's Vineyard, Massachusetts;Orcinus orca;2+;Harmonic;Watkins
+28;60026002;60026002;60026002.wav;60026002.txt;21/12/1960;21-Dec-1960;0.539;40960;WAW;80 mi. south of Martha's Vineyard, Massachusetts;Orcinus orca;1;Harmonic;Watkins
+29;60026003;60026003;60026003.wav;60026003.txt;21/12/1960;21-Dec-1960;0.979;40960;WAW;80 mi. south of Martha's Vineyard, Massachusetts;Orcinus orca;2;Harmonic;Watkins
+30;60026004;60026004;60026004.wav;60026004.txt;21/12/1960;21-Dec-1960;0.582;40960;WAW;80 mi. south of Martha's Vineyard, Massachusetts;Orcinus orca;1;Harmonic;Watkins
+31;60026005_1;60026005;60026005_1.wav;60026005_1.txt;21/12/1960;21-Dec-1960;1.649;40960;WAW;80 mi. south of Martha's Vineyard, Massachusetts;Orcinus orca;1;Harmonic;Watkins
+32;60026005_2;60026005;60026005_2.wav;60026005_2.txt;21/12/1960;21-Dec-1960;1.226;40960;WAW;80 mi. south of Martha's Vineyard, Massachusetts;Orcinus orca;1;Harmonic;Watkins
+33;60026006;60026006;60026006.wav;60026006.txt;21/12/1960;21-Dec-1960;1.256;40960;WAW;80 mi. south of Martha's Vineyard, Massachusetts;Orcinus orca;2;Harmonic;Watkins
+34;6002600A;6002600A;6002600A.wav;6002600A.txt;21/12/1960;21-Dec-1960;1.893;40960;WAW;80 mi. south of Martha's Vineyard, Massachusetts;Orcinus orca;3;Harmonic;Watkins
+35;6002600B;6002600B;6002600B.wav;6002600B.txt;21/12/1960;21-Dec-1960;1.893;40960;WAW;80 mi. south of Martha's Vineyard, Massachusetts;Orcinus orca;2;Impulse;Watkins
+36;62031001;62031001;62031001.wav;62031001.txt;17/09/1962;17-sept-62;1.417;81920;WES;;Physeter catodon;2;Impulse;Watkins
+37;62031003;62031003;62031003.wav;62031003.txt;17/09/1962;17-sept-62;10.903;81920;WES;;Physeter catodon;2;"Stationary;Impulse";Watkins
+38;63019001;63019001;63019001.wav;63019001.txt;26/03/1963;26-mars-63;0.774;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+39;63019002_1;63019002;63019002_1.wav;63019002_1.txt;26/03/1963;26-mars-63;0.82;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+40;63019002_2;63019002;63019002_2.wav;63019002_2.txt;26/03/1963;26-mars-63;0.681;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+41;63019003;63019003;63019003.wav;63019003.txt;26/03/1963;26-mars-63;0.802;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+42;63019004;63019004;63019004.wav;63019004.txt;26/03/1963;26-mars-63;1.222;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+43;63019005;63019005;63019005.wav;63019005.txt;26/03/1963;26-mars-63;0.905;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+44;63019007;63019007;63019007.wav;63019007.txt;26/03/1963;26-mars-63;3.0;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+45;6301900B;6301900B;6301900B.wav;6301900B.txt;26/03/1963;26-mars-63;1.41;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+46;6301900C_1;6301900C;6301900C_1.wav;6301900C_1.txt;26/03/1963;26-mars-63;0.546;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+47;6301900C_2;6301900C;6301900C_2.wav;6301900C_2.txt;26/03/1963;26-mars-63;0.531;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+48;6301900C_3;6301900C;6301900C_3.wav;6301900C_3.txt;26/03/1963;26-mars-63;0.484;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+49;6301900D_1;6301900D;6301900D_1.wav;6301900D_1.txt;26/03/1963;26-mars-63;0.281;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+50;6301900D_2;6301900D;6301900D_2.wav;6301900D_2.txt;26/03/1963;26-mars-63;0.3;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+51;6301900T;6301900T;6301900T.wav;6301900T.txt;26/03/1963;26-mars-63;0.592;5120;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+52;6301900V_1;6301900V;6301900V_1.wav;6301900V_1.txt;26/03/1963;26-mars-63;3.95;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+53;6301900V_2;6301900V;6301900V_2.wav;6301900V_2.txt;26/03/1963;26-mars-63;3.747;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+54;6301900W_1;6301900W;6301900W_1.wav;6301900W_1.txt;26/03/1963;26-mars-63;3.888;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+55;6301900W_2;6301900W;6301900W_2.wav;6301900W_2.txt;26/03/1963;26-mars-63;1.694;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+56;6301900Y_1;6301900Y;6301900Y_1.wav;6301900Y_1.txt;26/03/1963;26-mars-63;4.464;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+57;6301900Y_2;6301900Y;6301900Y_2.wav;6301900Y_2.txt;26/03/1963;26-mars-63;3.547;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+58;6301900Z_1;6301900Z;6301900Z_1.wav;6301900Z_1.txt;26/03/1963;26-mars-63;4.535;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+59;6301900Z_2;6301900Z;6301900Z_2.wav;6301900Z_2.txt;26/03/1963;26-mars-63;2.994;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+60;63019010_1;63019010;63019010_1.wav;63019010_1.txt;26/03/1963;26-mars-63;5.41;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+61;63019010_10;63019010;63019010_10.wav;63019010_10.txt;26/03/1963;26-mars-63;4.74;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+62;63019010_2;63019010;63019010_2.wav;63019010_2.txt;26/03/1963;26-mars-63;2.928;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+63;63019010_3;63019010;63019010_3.wav;63019010_3.txt;26/03/1963;26-mars-63;5.437;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+64;63019010_4;63019010;63019010_4.wav;63019010_4.txt;26/03/1963;26-mars-63;3.346;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+65;63019010_5;63019010;63019010_5.wav;63019010_5.txt;26/03/1963;26-mars-63;5.391;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+66;63019010_6;63019010;63019010_6.wav;63019010_6.txt;26/03/1963;26-mars-63;5.949;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+67;63019010_7;63019010;63019010_7.wav;63019010_7.txt;26/03/1963;26-mars-63;4.973;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+68;63019010_8;63019010;63019010_8.wav;63019010_8.txt;26/03/1963;26-mars-63;3.625;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+69;63019010_9;63019010;63019010_9.wav;63019010_9.txt;26/03/1963;26-mars-63;4.136;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+70;63019011_1;63019011;63019011_1.wav;63019011_1.txt;26/03/1963;26-mars-63;2.994;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+71;63019011_2;63019011;63019011_2.wav;63019011_2.txt;26/03/1963;26-mars-63;1.785;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+72;63019012;63019012;63019012.wav;63019012.txt;26/03/1963;26-mars-63;12.885;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+73;63019014_1;63019014;63019014_1.wav;63019014_1.txt;26/03/1963;26-mars-63;3.883;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+74;63019014_2;63019014;63019014_2.wav;63019014_2.txt;26/03/1963;26-mars-63;1.444;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+75;63019019_1;63019019;63019019_1.wav;63019019_1.txt;26/03/1963;26-mars-63;0.488;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+76;63019019_2;63019019;63019019_2.wav;63019019_2.txt;26/03/1963;26-mars-63;2.637;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+77;63019019_3;63019019;63019019_3.wav;63019019_3.txt;26/03/1963;26-mars-63;1.563;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+78;63019019_4;63019019;63019019_4.wav;63019019_4.txt;26/03/1963;26-mars-63;0.314;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+79;6301901B_1;6301901B;6301901B_1.wav;6301901B_1.txt;26/03/1963;26-mars-63;1.144;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+80;6301901B_2;6301901B;6301901B_2.wav;6301901B_2.txt;26/03/1963;26-mars-63;1.04;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+81;6301901B_3;6301901B;6301901B_3.wav;6301901B_3.txt;26/03/1963;26-mars-63;0.38;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+82;6301901C_1;6301901C;6301901C_1.wav;6301901C_1.txt;26/03/1963;26-mars-63;1.52;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+83;6301901C_2;6301901C;6301901C_2.wav;6301901C_2.txt;26/03/1963;26-mars-63;0.968;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+84;6301901C_3;6301901C;6301901C_3.wav;6301901C_3.txt;26/03/1963;26-mars-63;0.426;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+85;6301901D_1;6301901D;6301901D_1.wav;6301901D_1.txt;26/03/1963;26-mars-63;1.163;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+86;6301901D_2;6301901D;6301901D_2.wav;6301901D_2.txt;26/03/1963;26-mars-63;0.859;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+87;6301901D_3;6301901D;6301901D_3.wav;6301901D_3.txt;26/03/1963;26-mars-63;0.668;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+88;6301901D_4;6301901D;6301901D_4.wav;6301901D_4.txt;26/03/1963;26-mars-63;0.337;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+89;6301901U_1;6301901U;6301901U_1.wav;6301901U_1.txt;26/03/1963;26-mars-63;0.824;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+90;6301901U_2;6301901U;6301901U_2.wav;6301901U_2.txt;26/03/1963;26-mars-63;1.106;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+91;6301901U_3;6301901U;6301901U_3.wav;6301901U_3.txt;26/03/1963;26-mars-63;0.715;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+92;6301901U_4;6301901U;6301901U_4.wav;6301901U_4.txt;26/03/1963;26-mars-63;1.052;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+93;6301901U_5;6301901U;6301901U_5.wav;6301901U_5.txt;26/03/1963;26-mars-63;0.672;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+94;6301901V_1;6301901V;6301901V_1.wav;6301901V_1.txt;26/03/1963;26-mars-63;2.053;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+95;6301901V_2;6301901V;6301901V_2.wav;6301901V_2.txt;26/03/1963;26-mars-63;1.563;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+96;6301901V_3;6301901V;6301901V_3.wav;6301901V_3.txt;26/03/1963;26-mars-63;0.36;14900;Vernon Coleman;Argus Island, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+97;6304300E_1;6304300E;6304300E_1.wav;6304300E_1.txt;;1963;3.821;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+98;6304300E_2;6304300E;6304300E_2.wav;6304300E_2.txt;;1963;5.138;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+99;6304300F_1;6304300F;6304300F_1.wav;6304300F_1.txt;;1963;2.68;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+100;6304300F_2;6304300F;6304300F_2.wav;6304300F_2.txt;;1963;2.32;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+101;6304300F_3;6304300F;6304300F_3.wav;6304300F_3.txt;;1963;2.02;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+102;6304300F_4;6304300F;6304300F_4.wav;6304300F_4.txt;;1963;2.128;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+103;6304300F_5;6304300F;6304300F_5.wav;6304300F_5.txt;;1963;6.32;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+104;6304300K_1;6304300K;6304300K_1.wav;6304300K_1.txt;;1963;4.868;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+105;6304300K_2;6304300K;6304300K_2.wav;6304300K_2.txt;;1963;4.735;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+106;6304300M_1;6304300M;6304300M_1.wav;6304300M_1.txt;;1963;0.545;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+107;6304300M_2;6304300M;6304300M_2.wav;6304300M_2.txt;;1963;0.533;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+108;6304300M_3;6304300M;6304300M_3.wav;6304300M_3.txt;;1963;0.289;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+109;6304300M_4;6304300M;6304300M_4.wav;6304300M_4.txt;;1963;0.284;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+110;6304300M_5;6304300M;6304300M_5.wav;6304300M_5.txt;;1963;0.231;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+111;6304300M_6;6304300M;6304300M_6.wav;6304300M_6.txt;;1963;0.313;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+112;6304300N_1;6304300N;6304300N_1.wav;6304300N_1.txt;;1963;0.435;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+113;6304300N_2;6304300N;6304300N_2.wav;6304300N_2.txt;;1963;1.161;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+114;6304300N_3;6304300N;6304300N_3.wav;6304300N_3.txt;;1963;1.359;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+115;6304300N_4;6304300N;6304300N_4.wav;6304300N_4.txt;;1963;1.161;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+116;6304300N_5;6304300N;6304300N_5.wav;6304300N_5.txt;;1963;1.465;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+117;6304300N_6;6304300N;6304300N_6.wav;6304300N_6.txt;;1963;0.963;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+118;6304300O_1;6304300O;6304300O_1.wav;6304300O_1.txt;;1963;1.113;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+119;6304300O_2;6304300O;6304300O_2.wav;6304300O_2.txt;;1963;1.587;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+120;6304300O_3;6304300O;6304300O_3.wav;6304300O_3.txt;;1963;0.485;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+121;6304300O_4;6304300O;6304300O_4.wav;6304300O_4.txt;;1963;0.841;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+122;6304300O_5;6304300O;6304300O_5.wav;6304300O_5.txt;;1963;1.706;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+123;6304300O_6;6304300O;6304300O_6.wav;6304300O_6.txt;;1963;1.173;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+124;6304300O_7;6304300O;6304300O_7.wav;6304300O_7.txt;;1963;0.438;14900;Frank Watlington;Castle Harbour, Bermuda;Megaptera novaeangliae;1;Harmonic;Watkins
+125;64005009;64005009;64005009.wav;64005009.txt;05/05/1963;5-May-1963;0.769;55500;David Waller;Costa Rica;Stenella attenuata;20;Impulse;Watkins
+126;6400500D_1;6400500D;6400500D_1.wav;6400500D_1.txt;05/05/1963;5-May-1963;0.14;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+127;6400500D_2;6400500D;6400500D_2.wav;6400500D_2.txt;05/05/1963;5-May-1963;0.067;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+128;6400500D_3;6400500D;6400500D_3.wav;6400500D_3.txt;05/05/1963;5-May-1963;0.106;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+129;6400500D_4;6400500D;6400500D_4.wav;6400500D_4.txt;05/05/1963;5-May-1963;0.174;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+130;64005015_1;64005015;64005015_1.wav;64005015_1.txt;05/05/1963;5-May-1963;0.493;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+131;64005015_2;64005015;64005015_2.wav;64005015_2.txt;05/05/1963;5-May-1963;0.688;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+132;64005018_1;64005018;64005018_1.wav;64005018_1.txt;05/05/1963;5-May-1963;0.623;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+133;64005018_2;64005018;64005018_2.wav;64005018_2.txt;05/05/1963;5-May-1963;0.354;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+134;64005018_3;64005018;64005018_3.wav;64005018_3.txt;05/05/1963;5-May-1963;0.409;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+135;64005018_4;64005018;64005018_4.wav;64005018_4.txt;05/05/1963;5-May-1963;0.378;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+136;6400501A_1;6400501A;6400501A_1.wav;6400501A_1.txt;05/05/1963;5-May-1963;0.847;55500;David Waller;Costa Rica;Stenella attenuata;20;"Impulse;Harmonic";Watkins
+137;6400501A_2;6400501A;6400501A_2.wav;6400501A_2.txt;05/05/1963;5-May-1963;0.878;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+138;6400501A_3;6400501A;6400501A_3.wav;6400501A_3.txt;05/05/1963;5-May-1963;0.538;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+139;6400501C_1;6400501C;6400501C_1.wav;6400501C_1.txt;05/05/1963;5-May-1963;0.281;55500;David Waller;Costa Rica;Stenella attenuata;20;"Impulse;Harmonic";Watkins
+140;6400501C_10;6400501C;6400501C_10.wav;6400501C_10.txt;05/05/1963;5-May-1963;0.462;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+141;6400501C_11;6400501C;6400501C_11.wav;6400501C_11.txt;05/05/1963;5-May-1963;0.479;55500;David Waller;Costa Rica;Stenella attenuata;20;"Impulse;Harmonic";Watkins
+142;6400501C_2;6400501C;6400501C_2.wav;6400501C_2.txt;05/05/1963;5-May-1963;0.259;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+143;6400501C_3;6400501C;6400501C_3.wav;6400501C_3.txt;05/05/1963;5-May-1963;0.332;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+144;6400501C_4;6400501C;6400501C_4.wav;6400501C_4.txt;05/05/1963;5-May-1963;0.558;55500;David Waller;Costa Rica;Stenella attenuata;20;"Impulse;Harmonic";Watkins
+145;6400501C_5;6400501C;6400501C_5.wav;6400501C_5.txt;05/05/1963;5-May-1963;0.191;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+146;6400501C_6;6400501C;6400501C_6.wav;6400501C_6.txt;05/05/1963;5-May-1963;0.608;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+147;6400501C_7;6400501C;6400501C_7.wav;6400501C_7.txt;05/05/1963;5-May-1963;0.186;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+148;6400501C_8;6400501C;6400501C_8.wav;6400501C_8.txt;05/05/1963;5-May-1963;0.597;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+149;6400501C_9;6400501C;6400501C_9.wav;6400501C_9.txt;05/05/1963;5-May-1963;0.62;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+150;6400501D_1;6400501D;6400501D_1.wav;6400501D_1.txt;05/05/1963;5-May-1963;0.274;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+151;6400501D_2;6400501D;6400501D_2.wav;6400501D_2.txt;05/05/1963;5-May-1963;0.149;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+152;6400501D_3;6400501D;6400501D_3.wav;6400501D_3.txt;05/05/1963;5-May-1963;0.18;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+153;6400501D_4;6400501D;6400501D_4.wav;6400501D_4.txt;05/05/1963;5-May-1963;0.32;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+154;6400501D_5;6400501D;6400501D_5.wav;6400501D_5.txt;05/05/1963;5-May-1963;0.419;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+155;6400501D_6;6400501D;6400501D_6.wav;6400501D_6.txt;05/05/1963;5-May-1963;0.173;55500;David Waller;Costa Rica;Stenella attenuata;20;Harmonic;Watkins
+156;64020001_1;64020001;64020001_1.wav;64020001_1.txt;16/08/1964;16-Aug-1964;0.514;20480;WAW;Vancouver, British Columbia;Orcinus orca;1;Harmonic;Watkins
+157;64020001_2;64020001;64020001_2.wav;64020001_2.txt;16/08/1964;16-Aug-1964;0.475;20480;WAW;Vancouver, British Columbia;Orcinus orca;1;Harmonic;Watkins
+158;64020003_1;64020003;64020003_1.wav;64020003_1.txt;16/08/1964;16-Aug-1964;0.596;20480;WAW;Vancouver, British Columbia;Orcinus orca;1;Harmonic;Watkins
+159;64020003_2;64020003;64020003_2.wav;64020003_2.txt;16/08/1964;16-Aug-1964;0.469;20480;WAW;Vancouver, British Columbia;Orcinus orca;1;Harmonic;Watkins
+160;7100100C;7100100C;7100100C.wav;7100100C.txt;09/05/1971;9-May-1971;0.862;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+161;7100100N;7100100N;7100100N.wav;7100100N.txt;09/05/1971;9-May-1971;1.099;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+162;7100100X;7100100X;7100100X.wav;7100100X.txt;09/05/1971;9-May-1971;0.787;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+163;7100100Z;7100100Z;7100100Z.wav;7100100Z.txt;09/05/1971;9-May-1971;0.812;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+164;71001010;71001010;71001010.wav;71001010.txt;09/05/1971;9-May-1971;1.041;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+165;71001014;71001014;71001014.wav;71001014.txt;09/05/1971;9-May-1971;0.99;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+166;7100101A;7100101A;7100101A.wav;7100101A.txt;09/05/1971;9-May-1971;1.03;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+167;7100101B;7100101B;7100101B.wav;7100101B.txt;09/05/1971;9-May-1971;0.961;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+168;7100101I;7100101I;7100101I.wav;7100101I.txt;09/05/1971;9-May-1971;1.259;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+169;7100101J;7100101J;7100101J.wav;7100101J.txt;09/05/1971;9-May-1971;1.019;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+170;7100101K;7100101K;7100101K.wav;7100101K.txt;09/05/1971;9-May-1971;1.041;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+171;7100101M_1;7100101M;7100101M_1.wav;7100101M_1.txt;09/05/1971;9-May-1971;0.95;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+172;7100101M_2;7100101M;7100101M_2.wav;7100101M_2.txt;09/05/1971;9-May-1971;1.046;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+173;7100101O;7100101O;7100101O.wav;7100101O.txt;09/05/1971;9-May-1971;1.036;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+174;7100101R;7100101R;7100101R.wav;7100101R.txt;09/05/1971;9-May-1971;1.19;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+175;7100101V;7100101V;7100101V.wav;7100101V.txt;09/05/1971;9-May-1971;0.824;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+176;7100101X;7100101X;7100101X.wav;7100101X.txt;09/05/1971;9-May-1971;0.978;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+177;71001022;71001022;71001022.wav;71001022.txt;09/05/1971;9-May-1971;0.898;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+178;71001024;71001024;71001024.wav;71001024.txt;09/05/1971;9-May-1971;1.087;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+179;71001025;71001025;71001025.wav;71001025.txt;09/05/1971;9-May-1971;0.927;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+180;7100102G;7100102G;7100102G.wav;7100102G.txt;09/05/1971;9-May-1971;0.654;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+181;7100102O;7100102O;7100102O.wav;7100102O.txt;09/05/1971;9-May-1971;1.474;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+182;7100102S;7100102S;7100102S.wav;7100102S.txt;09/05/1971;9-May-1971;1.766;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+183;7100102W;7100102W;7100102W.wav;7100102W.txt;09/05/1971;9-May-1971;1.48;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+184;7100102Z;7100102Z;7100102Z.wav;7100102Z.txt;09/05/1971;9-May-1971;0.832;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+185;71001030;71001030;71001030.wav;71001030.txt;09/05/1971;9-May-1971;0.931;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+186;71001031;71001031;71001031.wav;71001031.txt;09/05/1971;9-May-1971;1.122;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+187;71001032;71001032;71001032.wav;71001032.txt;09/05/1971;9-May-1971;1.525;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+188;71001033;71001033;71001033.wav;71001033.txt;09/05/1971;9-May-1971;1.655;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+189;71001034;71001034;71001034.wav;71001034.txt;09/05/1971;9-May-1971;1.418;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+190;71001035;71001035;71001035.wav;71001035.txt;09/05/1971;9-May-1971;1.149;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+191;71001036;71001036;71001036.wav;71001036.txt;09/05/1971;9-May-1971;1.32;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+192;71001037;71001037;71001037.wav;71001037.txt;09/05/1971;9-May-1971;1.186;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+193;71001038;71001038;71001038.wav;71001038.txt;09/05/1971;9-May-1971;0.979;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+194;71001039;71001039;71001039.wav;71001039.txt;09/05/1971;9-May-1971;1.311;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;"Impulse;Harmonic";Watkins
+195;7100103A;7100103A;7100103A.wav;7100103A.txt;09/05/1971;9-May-1971;1.462;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+196;7100103B;7100103B;7100103B.wav;7100103B.txt;09/05/1971;9-May-1971;1.083;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+197;7100103C;7100103C;7100103C.wav;7100103C.txt;09/05/1971;9-May-1971;1.466;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+198;71003002_1;71003002;71003002_1.wav;71003002_1.txt;09/05/1971;9-May-1971;0.499;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;"Stationary;Impulse;Harmonic";Watkins
+199;71003002_2;71003002;71003002_2.wav;71003002_2.txt;09/05/1971;9-May-1971;0.102;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;"Stationary;Harmonic";Watkins
+200;71003002_3;71003002;71003002_3.wav;71003002_3.txt;09/05/1971;9-May-1971;0.083;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+201;71003002_4;71003002;71003002_4.wav;71003002_4.txt;09/05/1971;9-May-1971;0.076;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Other;Watkins
+202;71003002_5;71003002;71003002_5.wav;71003002_5.txt;09/05/1971;9-May-1971;0.147;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;"Stationary;Harmonic";Watkins
+203;71003003_1;71003003;71003003_1.wav;71003003_1.txt;09/05/1971;9-May-1971;0.244;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+204;71003003_2;71003003;71003003_2.wav;71003003_2.txt;09/05/1971;9-May-1971;0.137;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+205;71003003_3;71003003;71003003_3.wav;71003003_3.txt;09/05/1971;9-May-1971;0.106;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+206;71003003_4;71003003;71003003_4.wav;71003003_4.txt;09/05/1971;9-May-1971;0.103;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+207;71003003_5;71003003;71003003_5.wav;71003003_5.txt;09/05/1971;9-May-1971;0.07;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+208;71003004_1;71003004;71003004_1.wav;71003004_1.txt;09/05/1971;9-May-1971;0.133;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+209;71003004_2;71003004;71003004_2.wav;71003004_2.txt;09/05/1971;9-May-1971;0.123;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+210;71003004_3;71003004;71003004_3.wav;71003004_3.txt;09/05/1971;9-May-1971;0.115;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+211;71003004_4;71003004;71003004_4.wav;71003004_4.txt;09/05/1971;9-May-1971;0.106;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+212;71003005_1;71003005;71003005_1.wav;71003005_1.txt;09/05/1971;9-May-1971;0.256;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+213;71003005_2;71003005;71003005_2.wav;71003005_2.txt;09/05/1971;9-May-1971;0.057;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;Harmonic;Watkins
+214;71003005_3;71003005;71003005_3.wav;71003005_3.txt;09/05/1971;9-May-1971;0.21;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+215;71003005_4;71003005;71003005_4.wav;71003005_4.txt;09/05/1971;9-May-1971;0.112;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Impulse;Harmonic";Watkins
+216;71003006;71003006;71003006.wav;71003006.txt;09/05/1971;9-May-1971;0.451;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;NR;"Stationary;Impulse;Harmonic";Watkins
+217;71003007_1;71003007;71003007_1.wav;71003007_1.txt;09/05/1971;9-May-1971;0.513;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+218;71003007_2;71003007;71003007_2.wav;71003007_2.txt;09/05/1971;9-May-1971;0.259;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;Harmonic;Watkins
+219;7100300B_1;7100300B;7100300B_1.wav;7100300B_1.txt;09/05/1971;9-May-1971;0.646;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+220;7100300B_2;7100300B;7100300B_2.wav;7100300B_2.txt;09/05/1971;9-May-1971;0.159;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;Harmonic;Watkins
+221;7100300B_3;7100300B;7100300B_3.wav;7100300B_3.txt;09/05/1971;9-May-1971;0.168;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+222;7100300B_4;7100300B;7100300B_4.wav;7100300B_4.txt;09/05/1971;9-May-1971;0.206;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+223;7100300C;7100300C;7100300C.wav;7100300C.txt;09/05/1971;9-May-1971;1.89;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Impulse;Harmonic";Watkins
+224;7100300D_1;7100300D;7100300D_1.wav;7100300D_1.txt;09/05/1971;9-May-1971;0.545;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Impulse;Harmonic";Watkins
+225;7100300D_2;7100300D;7100300D_2.wav;7100300D_2.txt;09/05/1971;9-May-1971;0.51;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;Harmonic;Watkins
+226;7100300E;7100300E;7100300E.wav;7100300E.txt;09/05/1971;9-May-1971;1.89;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+227;7100300M;7100300M;7100300M.wav;7100300M.txt;09/05/1971;9-May-1971;1.417;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Impulse;Harmonic";Watkins
+228;7100300P_1;7100300P;7100300P_1.wav;7100300P_1.txt;09/05/1971;9-May-1971;0.05;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;Harmonic;Watkins
+229;7100300P_2;7100300P;7100300P_2.wav;7100300P_2.txt;09/05/1971;9-May-1971;0.132;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;Impulse;Watkins
+230;7100300P_3;7100300P;7100300P_3.wav;7100300P_3.txt;09/05/1971;9-May-1971;0.132;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;Harmonic;Watkins
+231;7100300V_1;7100300V;7100300V_1.wav;7100300V_1.txt;09/05/1971;9-May-1971;0.359;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Harmonic";Watkins
+232;7100300V_2;7100300V;7100300V_2.wav;7100300V_2.txt;09/05/1971;9-May-1971;0.349;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Impulse;Harmonic";Watkins
+233;7100300W;7100300W;7100300W.wav;7100300W.txt;09/05/1971;9-May-1971;1.417;81920;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;"Stationary;Impulse;Harmonic";Watkins
+234;71004004;71004004;71004004.wav;71004004.txt;09/05/1971;9-May-1971;1.632;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;"Impulse;Harmonic";Watkins
+235;71004009;71004009;71004009.wav;71004009.txt;09/05/1971;9-May-1971;1.462;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+236;71004015;71004015;71004015.wav;71004015.txt;09/05/1971;9-May-1971;1.084;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;"Impulse;Harmonic";Watkins
+237;71004017;71004017;71004017.wav;71004017.txt;09/05/1971;9-May-1971;1.455;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+238;71004018;71004018;71004018.wav;71004018.txt;09/05/1971;9-May-1971;1.698;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+239;71004019;71004019;71004019.wav;71004019.txt;09/05/1971;9-May-1971;1.616;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;Harmonic;Watkins
+240;7100401A;7100401A;7100401A.wav;7100401A.txt;09/05/1971;9-May-1971;1.344;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;5;Harmonic;Watkins
+241;7100401B;7100401B;7100401B.wav;7100401B.txt;09/05/1971;9-May-1971;1.413;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+242;7100401C;7100401C;7100401C.wav;7100401C.txt;09/05/1971;9-May-1971;1.544;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+243;7100401D;7100401D;7100401D.wav;7100401D.txt;09/05/1971;9-May-1971;1.647;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;Harmonic;Watkins
+244;7100401E;7100401E;7100401E.wav;7100401E.txt;09/05/1971;9-May-1971;1.07;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;6;Harmonic;Watkins
+245;7100401F;7100401F;7100401F.wav;7100401F.txt;09/05/1971;9-May-1971;1.032;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;6;Harmonic;Watkins
+246;7100401G;7100401G;7100401G.wav;7100401G.txt;09/05/1971;9-May-1971;1.044;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;6;Harmonic;Watkins
+247;7100401H;7100401H;7100401H.wav;7100401H.txt;09/05/1971;9-May-1971;1.347;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+248;7100401I;7100401I;7100401I.wav;7100401I.txt;09/05/1971;9-May-1971;1.56;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+249;7100700C;7100700C;7100700C.wav;7100700C.txt;10/05/1971;10-May-1971;0.743;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;1;Harmonic;Watkins
+250;7100700O;7100700O;7100700O.wav;7100700O.txt;10/05/1971;10-May-1971;1.111;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;1;Harmonic;Watkins
+251;71008001;71008001;71008001.wav;71008001.txt;10/05/1971;10-May-1971;1.376;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;"Impulse;Harmonic";Watkins
+252;71008002;71008002;71008002.wav;71008002.txt;10/05/1971;10-May-1971;1.413;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;"Impulse;Harmonic";Watkins
+253;71008008;71008008;71008008.wav;71008008.txt;10/05/1971;10-May-1971;1.56;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+254;71008009;71008009;71008009.wav;71008009.txt;10/05/1971;10-May-1971;1.921;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;"Impulse;Harmonic";Watkins
+255;7100800D;7100800D;7100800D.wav;7100800D.txt;10/05/1971;10-May-1971;1.062;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;"Impulse;Harmonic";Watkins
+256;7100800L;7100800L;7100800L.wav;7100800L.txt;10/05/1971;10-May-1971;1.099;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;3;"Impulse;Harmonic";Watkins
+257;7100800R;7100800R;7100800R.wav;7100800R.txt;10/05/1971;10-May-1971;3.046;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;"Impulse;Harmonic";Watkins
+258;7100800Z;7100800Z;7100800Z.wav;7100800Z.txt;10/05/1971;10-May-1971;1.705;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+259;7100801E;7100801E;7100801E.wav;7100801E.txt;10/05/1971;10-May-1971;1.317;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;6;"Impulse;Harmonic";Watkins
+260;7100801F;7100801F;7100801F.wav;7100801F.txt;10/05/1971;10-May-1971;2.247;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;6;"Impulse;Harmonic";Watkins
+261;7100801G;7100801G;7100801G.wav;7100801G.txt;10/05/1971;10-May-1971;1.31;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;6;"Impulse;Harmonic";Watkins
+262;7100801H;7100801H;7100801H.wav;7100801H.txt;10/05/1971;10-May-1971;0.988;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;6;"Impulse;Harmonic";Watkins
+263;7100801I;7100801I;7100801I.wav;7100801I.txt;10/05/1971;10-May-1971;1.648;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;6;"Impulse;Harmonic";Watkins
+264;7100801J;7100801J;7100801J.wav;7100801J.txt;10/05/1971;10-May-1971;1.103;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;6;"Impulse;Harmonic";Watkins
+265;7100801K;7100801K;7100801K.wav;7100801K.txt;10/05/1971;10-May-1971;1.685;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+266;7100801L;7100801L;7100801L.wav;7100801L.txt;10/05/1971;10-May-1971;1.731;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+267;7100801M;7100801M;7100801M.wav;7100801M.txt;10/05/1971;10-May-1971;1.299;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+268;7100801N;7100801N;7100801N.wav;7100801N.txt;10/05/1971;10-May-1971;1.769;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+269;7100801O;7100801O;7100801O.wav;7100801O.txt;10/05/1971;10-May-1971;1.485;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;Harmonic;Watkins
+270;7100901A;7100901A;7100901A.wav;7100901A.txt;13/05/1971;13-May-1971;0.406;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+271;71010007;71010007;71010007.wav;71010007.txt;13/05/1971;13-May-1971;1.53;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;"Impulse;Harmonic";Watkins
+272;71010018;71010018;71010018.wav;71010018.txt;13/05/1971;13-May-1971;1.19;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+273;7101001C;7101001C;7101001C.wav;7101001C.txt;13/05/1971;13-May-1971;1.064;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;10;"Impulse;Harmonic";Watkins
+274;7101001D;7101001D;7101001D.wav;7101001D.txt;13/05/1971;13-May-1971;1.357;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+275;7101001E;7101001E;7101001E.wav;7101001E.txt;13/05/1971;13-May-1971;1.43;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+276;7101001F;7101001F;7101001F.wav;7101001F.txt;13/05/1971;13-May-1971;1.433;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;2;Harmonic;Watkins
+277;7101001G;7101001G;7101001G.wav;7101001G.txt;13/05/1971;13-May-1971;1.058;80000;WAW;Kealakekua Bay, Hawaii;Stenella longirostris;4;"Impulse;Harmonic";Watkins
+278;72009001;72009001;72009001.wav;72009001.txt;06/08/1972;6-Aug-1972;5.25;40960;WAW;Delaware;Physeter catodon;5;Impulse;Watkins
+279;72009002;72009002;72009002.wav;72009002.txt;06/08/1972;6-Aug-1972;2.835;40960;WAW;Delaware;Physeter catodon;4;Impulse;Watkins
+280;72009003;72009003;72009003.wav;72009003.txt;06/08/1972;6-Aug-1972;1.417;40960;WAW;Delaware;Physeter catodon;2;Impulse;Watkins
+281;72009004_1;72009004;72009004_1.wav;72009004_1.txt;06/08/1972;6-Aug-1972;0.734;40960;WAW;Delaware;Physeter catodon;4;Impulse;Watkins
+282;72009004_2;72009004;72009004_2.wav;72009004_2.txt;06/08/1972;6-Aug-1972;0.645;40960;WAW;Delaware;Physeter catodon;4;Impulse;Watkins
+283;72009005;72009005;72009005.wav;72009005.txt;06/08/1972;6-Aug-1972;2.573;40960;WAW;Delaware;Physeter catodon;3;Impulse;Watkins
+284;72009006_1;72009006;72009006_1.wav;72009006_1.txt;06/08/1972;6-Aug-1972;1.313;40960;WAW;Delaware;Physeter catodon;3;Impulse;Watkins
+285;72009006_2;72009006;72009006_2.wav;72009006_2.txt;06/08/1972;6-Aug-1972;0.657;40960;WAW;Delaware;Physeter catodon;3;Impulse;Watkins
+286;79002004;79002004;79002004.wav;79002004.txt;;oct-77;1.151;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1;Harmonic;Watkins
+287;79002007;79002007;79002007.wav;79002007.txt;;oct-77;0.855;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1;Harmonic;Watkins
+288;7900200K;7900200K;7900200K.wav;7900200K.txt;;oct-77;1.191;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1;Harmonic;Watkins
+289;7900200L;7900200L;7900200L.wav;7900200L.txt;;oct-77;1.165;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1;Harmonic;Watkins
+290;7900200Q_1;7900200Q;7900200Q_1.wav;7900200Q_1.txt;;oct-77;1.01;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;2 or 3;Harmonic;Watkins
+291;7900200Q_2;7900200Q;7900200Q_2.wav;7900200Q_2.txt;;oct-77;1.066;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;2 or 3;Harmonic;Watkins
+292;7900200R;7900200R;7900200R.wav;7900200R.txt;;oct-77;1.372;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;2 or 3;Harmonic;Watkins
+293;7900200S;7900200S;7900200S.wav;7900200S.txt;;oct-77;1.074;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;2;Harmonic;Watkins
+294;7900200T_1;7900200T;7900200T_1.wav;7900200T_1.txt;;oct-77;0.805;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;2;Harmonic;Watkins
+295;7900200T_2;7900200T;7900200T_2.wav;7900200T_2.txt;;oct-77;1.03;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;2;Harmonic;Watkins
+296;7900200U;7900200U;7900200U.wav;7900200U.txt;;oct-77;1.121;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;2;Harmonic;Watkins
+297;7900200V;7900200V;7900200V.wav;7900200V.txt;;oct-77;0.992;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1;Harmonic;Watkins
+298;7900200W;7900200W;7900200W.wav;7900200W.txt;;oct-77;0.946;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1;Harmonic;Watkins
+299;7900200X;7900200X;7900200X.wav;7900200X.txt;;oct-77;1.114;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1;Harmonic;Watkins
+300;7900200Y;7900200Y;7900200Y.wav;7900200Y.txt;;oct-77;0.946;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1;Harmonic;Watkins
+301;7900200Z;7900200Z;7900200Z.wav;7900200Z.txt;;oct-77;0.816;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1 or 2;Harmonic;Watkins
+302;79002010_1;79002010;79002010_1.wav;79002010_1.txt;;oct-77;0.695;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1 or 2;Harmonic;Watkins
+303;79002010_2;79002010;79002010_2.wav;79002010_2.txt;;oct-77;0.325;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1 or 2;Harmonic;Watkins
+304;79002011;79002011;79002011.wav;79002011.txt;;oct-77;0.866;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1 or 2;Harmonic;Watkins
+305;79002012;79002012;79002012.wav;79002012.txt;;oct-77;1.102;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1 or 2;Harmonic;Watkins
+306;79002013;79002013;79002013.wav;79002013.txt;;oct-77;0.766;5120;C. W. Clark;Golfo San Jose, Argentina;Eubalaena australis;1 or 2;Harmonic;Watkins
+307;8103800Y;8103800Y;8103800Y.wav;8103800Y.txt;24/11/1981;24-nov-81;0.603;80000;WAW;3 mi. WSW St. Vincent;Stenella longirostris;1;"Stationary;Harmonic";Watkins
+308;83002001;83002001;83002001.wav;83002001.txt;;Aug-1982;0.636;5120;William Dawbin;Warmwarnbool, Australia;Eubalaena australis;1;Harmonic;Watkins
+309;83002002;83002002;83002002.wav;83002002.txt;;Aug-1982;0.819;5120;William Dawbin;Warmwarnbool, Australia;Eubalaena australis;1;Harmonic;Watkins
+310;83002004;83002004;83002004.wav;83002004.txt;;Aug-1982;0.992;5120;William Dawbin;Warmwarnbool, Australia;Eubalaena australis;1;Harmonic;Watkins
+311;83002009;83002009;83002009.wav;83002009.txt;;Aug-1982;0.493;5120;William Dawbin;Warrnambool, Australia;Eubalaena australis;1;Harmonic;Watkins
+312;8300200A;8300200A;8300200A.wav;8300200A.txt;;Aug-1982;0.876;5120;William Dawbin;Warrnambool, Australia;Eubalaena australis;1;Harmonic;Watkins
+313;8300200B;8300200B;8300200B.wav;8300200B.txt;;Aug-1982;0.853;5120;William Dawbin;Warrnambool, Australia;Eubalaena australis;1;Harmonic;Watkins
+314;8300200C;8300200C;8300200C.wav;8300200C.txt;;Aug-1982;0.903;5120;William Dawbin;Warrnambool, Australia;Eubalaena australis;1;Harmonic;Watkins
+315;83019001_1;83019001;83019001_1.wav;83019001_1.txt;09/11/1983;09-nov-83;0.078;40960;WAW;Bequia;Physeter catodon;6;Impulse;Watkins
+316;83019001_2;83019001;83019001_2.wav;83019001_2.txt;09/11/1983;09-nov-83;0.044;40960;WAW;Bequia;Physeter catodon;6;Impulse;Watkins
+317;84014001;84014001;84014001.wav;84014001.txt;20/03/1984;20-mars-84;0.71;40960;WAW;N end of Dominica;Physeter catodon;3;Impulse;Watkins
+318;84014003;84014003;84014003.wav;84014003.txt;20/03/1984;20-mars-84;0.71;40960;WAW;N end of Dominica;Physeter catodon;3;Impulse;Watkins
+319;84014009;84014009;84014009.wav;84014009.txt;20/03/1984;20-mars-84;3.889;40960;WAW;N end of Dominica;Physeter catodon;4;Impulse;Watkins
+320;8401400A_1;8401400A;8401400A_1.wav;8401400A_1.txt;20/03/1984;20-mars-84;1.232;40960;WAW;N end of Dominica;Physeter catodon;4;Impulse;Watkins
+321;8401400A_2;8401400A;8401400A_2.wav;8401400A_2.txt;20/03/1984;20-mars-84;0.506;40960;WAW;N end of Dominica;Physeter catodon;4;Impulse;Watkins
+322;8401400B;8401400B;8401400B.wav;8401400B.txt;20/03/1984;20-mars-84;1.114;40960;WAW;N end of Dominica;Physeter catodon;4;Impulse;Watkins
+323;85004001;85004001;85004001.wav;85004001.txt;18/08/1985;18-Aug-1985;2.831;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Impulse;Watkins
+324;85004002;85004002;85004002.wav;85004002.txt;18/08/1985;18-Aug-1985;2.831;81920;WAW;50 mi. NE Malta;Physeter catodon;2;"Stationary;Impulse";Watkins
+325;85004003;85004003;85004003.wav;85004003.txt;18/08/1985;18-Aug-1985;2.559;81920;WAW;50 mi. NE Malta;Physeter catodon;1;Impulse;Watkins
+326;85004004;85004004;85004004.wav;85004004.txt;18/08/1985;18-Aug-1985;2.559;81920;WAW;50 mi. NE Malta;Physeter catodon;1;Impulse;Watkins
+327;85004005;85004005;85004005.wav;85004005.txt;18/08/1985;18-Aug-1985;2.559;81920;WAW;50 mi. NE Malta;Physeter catodon;1;Impulse;Watkins
+328;85004006;85004006;85004006.wav;85004006.txt;18/08/1985;18-Aug-1985;2.765;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Impulse;Watkins
+329;85004007;85004007;85004007.wav;85004007.txt;18/08/1985;18-Aug-1985;2.732;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Impulse;Watkins
+330;85005002;85005002;85005002.wav;85005002.txt;18/08/1985;18-Aug-1985;1.673;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Impulse;Watkins
+331;85005003_1;85005003;85005003_1.wav;85005003_1.txt;18/08/1985;18-Aug-1985;0.053;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Impulse;Watkins
+332;85005003_2;85005003;85005003_2.wav;85005003_2.txt;18/08/1985;18-Aug-1985;0.064;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Harmonic;Watkins
+333;85005003_3;85005003;85005003_3.wav;85005003_3.txt;18/08/1985;18-Aug-1985;0.073;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Impulse;Watkins
+334;85005003_4;85005003;85005003_4.wav;85005003_4.txt;18/08/1985;18-Aug-1985;0.123;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Impulse;Watkins
+335;85005004_1;85005004;85005004_1.wav;85005004_1.txt;18/08/1985;18-Aug-1985;0.092;81920;WAW;50 mi. NE Malta;Physeter catodon;1;Impulse;Watkins
+336;85005004_2;85005004;85005004_2.wav;85005004_2.txt;18/08/1985;18-Aug-1985;0.064;81920;WAW;50 mi. NE Malta;Physeter catodon;1;Impulse;Watkins
+337;85005004_3;85005004;85005004_3.wav;85005004_3.txt;18/08/1985;18-Aug-1985;0.084;81920;WAW;50 mi. NE Malta;Physeter catodon;1;Impulse;Watkins
+338;85005005_1;85005005;85005005_1.wav;85005005_1.txt;18/08/1985;18-Aug-1985;0.068;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Impulse;Watkins
+339;85005005_2;85005005;85005005_2.wav;85005005_2.txt;18/08/1985;18-Aug-1985;0.068;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Harmonic;Watkins
+340;85005005_3;85005005;85005005_3.wav;85005005_3.txt;18/08/1985;18-Aug-1985;0.066;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Impulse;Watkins
+341;85005005_4;85005005;85005005_4.wav;85005005_4.txt;18/08/1985;18-Aug-1985;0.055;81920;WAW;50 mi. NE Malta;Physeter catodon;2;Harmonic;Watkins
+342;85005006;85005006;85005006.wav;85005006.txt;18/08/1985;18-Aug-1985;2.826;81920;WAW;50 mi. NE Malta;Physeter catodon;3;Impulse;Watkins
+343;87017001;87017001;87017001.wav;87017001.txt;29/04/1987;29-Apr-1987;0.931;40960;WAW;Dominica Is;Physeter catodon;1;Impulse;Watkins
+344;87017002;87017002;87017002.wav;87017002.txt;29/04/1987;29-Apr-1987;3.0;40960;WAW;Dominica Is;Physeter catodon;5;Impulse;Watkins
+345;8800201M;8800201M;8800201M.wav;8800201M.txt;22/07/1988;22-juil-88;18.692;81600;M Podesta;Ligurian Sea, NW Italy;Physeter catodon;2;"Stationary;Impulse";Watkins
+346;8800201N;8800201N;8800201N.wav;8800201N.txt;22/07/1988;22-juil-88;17.53;81600;M Podesta;Ligurian Sea, NW Italy;Physeter catodon;1;"Stationary;Impulse";Watkins
+347;89405023_1;89405023;89405023_1.wav;89405023_1.txt;09/09/1989;09-sept-89;0.342;21900;Hanne Strager;Andenes, Norway;Orcinus orca;4+;Harmonic;Watkins
+348;89405023_2;89405023;89405023_2.wav;89405023_2.txt;09/09/1989;09-sept-89;1.247;21900;Hanne Strager;Andenes, Norway;Orcinus orca;4+;Harmonic;Watkins
+349;89405023_3;89405023;89405023_3.wav;89405023_3.txt;09/09/1989;09-sept-89;0.684;21900;Hanne Strager;Andenes, Norway;Orcinus orca;4+;Harmonic;Watkins
+350;89405023_4;89405023;89405023_4.wav;89405023_4.txt;09/09/1989;09-sept-89;1.556;21900;Hanne Strager;Andenes, Norway;Orcinus orca;4+;Harmonic;Watkins
+351;89514001;89514001;89514001.wav;89514001.txt;21/06/1989;21-juin-89;1.125;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+352;89514002;89514002;89514002.wav;89514002.txt;21/06/1989;21-juin-89;1.125;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+353;89514003_1;89514003;89514003_1.wav;89514003_1.txt;21/06/1989;21-juin-89;0.183;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+354;89514003_2;89514003;89514003_2.wav;89514003_2.txt;21/06/1989;21-juin-89;0.217;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+355;89514003_3;89514003;89514003_3.wav;89514003_3.txt;21/06/1989;21-juin-89;0.104;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+356;89514003_4;89514003;89514003_4.wav;89514003_4.txt;21/06/1989;21-juin-89;0.241;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+357;89514003_5;89514003;89514003_5.wav;89514003_5.txt;21/06/1989;21-juin-89;0.089;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+358;89514003_6;89514003;89514003_6.wav;89514003_6.txt;21/06/1989;21-juin-89;0.25;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+359;89514004;89514004;89514004.wav;89514004.txt;22/06/1989;22-juin-89;1.5;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+360;89514005_1;89514005;89514005_1.wav;89514005_1.txt;22/06/1989;22-juin-89;0.267;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+361;89514005_2;89514005;89514005_2.wav;89514005_2.txt;22/06/1989;22-juin-89;0.501;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;"Impulse;Harmonic";Watkins
+362;89514005_3;89514005;89514005_3.wav;89514005_3.txt;22/06/1989;22-juin-89;0.532;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;"Impulse;Harmonic";Watkins
+363;89514005_4;89514005;89514005_4.wav;89514005_4.txt;22/06/1989;22-juin-89;0.137;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;"Impulse;Harmonic";Watkins
+364;89514010;89514010;89514010.wav;89514010.txt;21/06/1989;21-juin-89;0.962;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+365;89514011;89514011;89514011.wav;89514011.txt;21/06/1989;21-juin-89;1.077;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+366;89514012;89514012;89514012.wav;89514012.txt;21/06/1989;21-juin-89;1.079;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+367;89514013_1;89514013;89514013_1.wav;89514013_1.txt;21/06/1989;21-juin-89;0.211;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+368;89514013_2;89514013;89514013_2.wav;89514013_2.txt;21/06/1989;21-juin-89;0.26;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+369;89514013_3;89514013;89514013_3.wav;89514013_3.txt;21/06/1989;21-juin-89;0.15;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+370;89514013_4;89514013;89514013_4.wav;89514013_4.txt;21/06/1989;21-juin-89;0.256;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+371;89514013_5;89514013;89514013_5.wav;89514013_5.txt;21/06/1989;21-juin-89;0.116;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+372;89514014_1;89514014;89514014_1.wav;89514014_1.txt;21/06/1989;21-juin-89;0.189;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+373;89514014_2;89514014;89514014_2.wav;89514014_2.txt;21/06/1989;21-juin-89;0.267;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+374;89514014_3;89514014;89514014_3.wav;89514014_3.txt;21/06/1989;21-juin-89;0.13;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+375;89514014_4;89514014;89514014_4.wav;89514014_4.txt;21/06/1989;21-juin-89;0.27;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+376;89514014_5;89514014;89514014_5.wav;89514014_5.txt;21/06/1989;21-juin-89;0.139;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+377;89514015_1;89514015;89514015_1.wav;89514015_1.txt;21/06/1989;21-juin-89;0.188;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+378;89514015_2;89514015;89514015_2.wav;89514015_2.txt;21/06/1989;21-juin-89;0.252;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+379;89514015_3;89514015;89514015_3.wav;89514015_3.txt;21/06/1989;21-juin-89;0.121;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+380;89514015_4;89514015;89514015_4.wav;89514015_4.txt;21/06/1989;21-juin-89;0.254;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+381;89514015_5;89514015;89514015_5.wav;89514015_5.txt;21/06/1989;21-juin-89;0.114;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+382;89514015_6;89514015;89514015_6.wav;89514015_6.txt;21/06/1989;21-juin-89;0.211;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+383;89514017_1;89514017;89514017_1.wav;89514017_1.txt;21/06/1989;21-juin-89;0.415;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+384;89514017_2;89514017;89514017_2.wav;89514017_2.txt;21/06/1989;21-juin-89;0.511;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;"Impulse;Harmonic";Watkins
+385;89514018_1;89514018;89514018_1.wav;89514018_1.txt;21/06/1989;21-juin-89;0.347;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;"Impulse;Harmonic";Watkins
+386;89514018_2;89514018;89514018_2.wav;89514018_2.txt;21/06/1989;21-juin-89;0.47;81920;Laela Sayigh;Sarasota, Florida;Tursiops truncatus;1;Harmonic;Watkins
+387;90028007;90028007;90028007.wav;90028007.txt;07/04/1990;7-Apr-1990;1.417;81920;WAW;Dominica;Stenella attenuata;5+;"Stationary;Impulse;Harmonic";Watkins
+388;90028008_1;90028008;90028008_1.wav;90028008_1.txt;07/04/1990;7-Apr-1990;0.185;81920;WAW;Dominica;Stenella attenuata;5+;"Stationary;Impulse";Watkins
+389;90028008_2;90028008;90028008_2.wav;90028008_2.txt;07/04/1990;7-Apr-1990;0.347;81920;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+390;90028008_3;90028008;90028008_3.wav;90028008_3.txt;07/04/1990;7-Apr-1990;0.559;81920;WAW;Dominica;Stenella attenuata;5+;"Stationary;Impulse;Harmonic";Watkins
+391;90028009;90028009;90028009.wav;90028009.txt;07/04/1990;7-Apr-1990;0.708;81920;WAW;Dominica;Stenella attenuata;5+;"Stationary;Impulse;Harmonic";Watkins
+392;9002800A_1;9002800A;9002800A_1.wav;9002800A_1.txt;07/04/1990;7-Apr-1990;0.434;81920;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+393;9002800A_2;9002800A;9002800A_2.wav;9002800A_2.txt;07/04/1990;7-Apr-1990;0.531;81920;WAW;Dominica;Stenella attenuata;5+;"Stationary;Impulse;Harmonic";Watkins
+394;9002800F;9002800F;9002800F.wav;9002800F.txt;07/04/1990;7-Apr-1990;0.71;81920;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+395;9004400O;9004400O;9004400O.wav;9004400O.txt;17/10/1990;17-oct-90;1.194;60600;WAW;;Stenella attenuata;40  on tape;"Impulse;Harmonic";Watkins
+396;9004400Y;9004400Y;9004400Y.wav;9004400Y.txt;17/10/1991;17-oct-91;1.117;60600;WAW;;Stenella attenuata;40  on tape;"Impulse;Harmonic";Watkins
+397;9004401S;9004401S;9004401S.wav;9004401S.txt;17/10/1992;17-oct-92;1.051;60600;WAW;;Stenella attenuata;40  on tape;Harmonic;Watkins
+398;9004401T;9004401T;9004401T.wav;9004401T.txt;17/10/1993;17-oct-93;0.936;60600;WAW;;Stenella attenuata;40  on tape;"Impulse;Harmonic";Watkins
+399;9004401U;9004401U;9004401U.wav;9004401U.txt;17/10/1994;17-oct-94;1.004;60600;WAW;;Stenella attenuata;40  on tape;Harmonic;Watkins
+400;9004401V;9004401V;9004401V.wav;9004401V.txt;17/10/1995;17-oct-95;0.992;60600;WAW;;Stenella attenuata;40  on tape;Harmonic;Watkins
+401;9004401W;9004401W;9004401W.wav;9004401W.txt;17/10/1996;17-oct-96;1.257;60600;WAW;;Stenella attenuata;40  on tape;"Impulse;Harmonic";Watkins
+402;9004401X;9004401X;9004401X.wav;9004401X.txt;17/10/1997;17-oct-97;0.989;60600;WAW;;Stenella attenuata;40  on tape;"Impulse;Harmonic";Watkins
+403;9004401Y;9004401Y;9004401Y.wav;9004401Y.txt;17/10/1998;17-oct-98;0.82;60600;WAW;;Stenella attenuata;40  on tape;"Impulse;Harmonic";Watkins
+404;9004401Z;9004401Z;9004401Z.wav;9004401Z.txt;17/10/1999;17-oct-99;0.788;60600;WAW;;Stenella attenuata;40  on tape;Harmonic;Watkins
+405;90044021;90044021;90044021.wav;90044021.txt;17/10/2000;17-oct-00;0.988;60600;WAW;;Stenella attenuata;40  on tape;Harmonic;Watkins
+406;90058068;90058068;90058068.wav;90058068.txt;21/10/1990;21-oct-90;0.741;60600;WAW;DOMINICA;Stenella attenuata;100-150;Harmonic;Watkins
+407;9005807N;9005807N;9005807N.wav;9005807N.txt;21/10/1990;21-oct-90;1.059;60600;WAW;DOMINICA;Stenella attenuata;100-150;"Impulse;Harmonic";Watkins
+408;9005807O;9005807O;9005807O.wav;9005807O.txt;21/10/1990;21-oct-90;1.384;60600;WAW;DOMINICA;Stenella attenuata;100-150;"Impulse;Harmonic";Watkins
+409;9005807P;9005807P;9005807P.wav;9005807P.txt;21/10/1990;21-oct-90;1.441;60600;WAW;DOMINICA;Stenella attenuata;100-150;"Impulse;Harmonic";Watkins
+410;91003001;91003001;91003001.wav;91003001.txt;21/10/1991;21-oct-91;17.812;81920;WAW;Dominica;Physeter catodon;3;Impulse;Watkins
+411;91003002;91003002;91003002.wav;91003002.txt;21/10/1991;21-oct-91;17.812;81920;WAW;Dominica;Physeter catodon;3;"Stationary;Impulse";Watkins
+412;91003003;91003003;91003003.wav;91003003.txt;21/10/1991;21-oct-91;17.812;81920;WAW;Dominica;Physeter catodon;3;Impulse;Watkins
+413;91003005;91003005;91003005.wav;91003005.txt;21/10/1991;21-oct-91;17.812;81920;WAW;Dominica;Physeter catodon;3;Impulse;Watkins
+414;92201002_1;92201002;92201002_1.wav;92201002_1.txt;14/02/1992;14-Feb-1992;0.955;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+415;92201002_2;92201002;92201002_2.wav;92201002_2.txt;14/02/1992;14-Feb-1992;0.803;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+416;92201002_3;92201002;92201002_3.wav;92201002_3.txt;14/02/1992;14-Feb-1992;1.006;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+417;92201003;92201003;92201003.wav;92201003.txt;14/02/1992;14-Feb-1992;0.848;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+418;9220100E_1;9220100E;9220100E_1.wav;9220100E_1.txt;14/02/1992;14-Feb-1992;0.758;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+419;9220100E_2;9220100E;9220100E_2.wav;9220100E_2.txt;14/02/1992;14-Feb-1992;1.058;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+420;9220100E_3;9220100E;9220100E_3.wav;9220100E_3.txt;14/02/1992;14-Feb-1992;0.751;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+421;9220100E_4;9220100E;9220100E_4.wav;9220100E_4.txt;14/02/1992;14-Feb-1992;0.423;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+422;9220100F_1;9220100F;9220100F_1.wav;9220100F_1.txt;14/02/1992;14-Feb-1992;0.859;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+423;9220100F_2;9220100F;9220100F_2.wav;9220100F_2.txt;14/02/1992;14-Feb-1992;0.407;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+424;9220100Q_1;9220100Q;9220100Q_1.wav;9220100Q_1.txt;14/02/1992;14-Feb-1992;1.36;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+425;9220100Q_2;9220100Q;9220100Q_2.wav;9220100Q_2.txt;14/02/1992;14-Feb-1992;0.936;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+426;9220100W_1;9220100W;9220100W_1.wav;9220100W_1.txt;14/02/1992;14-Feb-1992;1.695;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+427;9220100W_2;9220100W;9220100W_2.wav;9220100W_2.txt;14/02/1992;14-Feb-1992;1.045;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+428;9220100W_3;9220100W;9220100W_3.wav;9220100W_3.txt;14/02/1992;14-Feb-1992;1.34;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+429;9220100Z;9220100Z;9220100Z.wav;9220100Z.txt;14/02/1992;14-Feb-1992;1.847;14900;Paul A. Knapp Jr.;1-1.5 miles North of Tortola, British Virgin Islands;Megaptera novaeangliae;1;Harmonic;Watkins
+430;9230000L_1;9230000L;9230000L_1.wav;9230000L_1.txt;30/12/1992;30-Dec-1992;1.059;21900;Florian Graner | Victoria Turner;Kikvika, Norway;Orcinus orca;1;Harmonic;Watkins
+431;9230000L_2;9230000L;9230000L_2.wav;9230000L_2.txt;30/12/1992;30-Dec-1992;0.5;21900;Florian Graner | Victoria Turner;Kikvika, Norway;Orcinus orca;1;Harmonic;Watkins
+432;92300013;92300013;92300013.wav;92300013.txt;30/12/1992;30-Dec-1992;1.311;21900;Florian Graner | Victoria Turner;Kikvika, Norway;Orcinus orca;1+;Harmonic;Watkins
+433;92301007;92301007;92301007.wav;92301007.txt;30/12/1992;30-Dec-1992;2.162;21900;Florian Graner | Victoria Turner;Kikvika, Norway;Orcinus orca;1;Harmonic;Watkins
+434;92304008;92304008;92304008.wav;92304008.txt;01/04/1993;01-Apr-1993;1.266;21900;Florian Graner | Victoria Turner;Kikvika, Norway;Orcinus orca;1;"Stationary;Harmonic";Watkins
+435;9230400D_1;9230400D;9230400D_1.wav;9230400D_1.txt;01/04/1993;01-Apr-1993;0.418;21900;Florian Graner | Victoria Turner;Kikvika, Norway;Orcinus orca;1 or 2;Harmonic;Watkins
+436;9230400D_2;9230400D;9230400D_2.wav;9230400D_2.txt;01/04/1993;01-Apr-1993;0.96;21900;Florian Graner | Victoria Turner;Kikvika, Norway;Orcinus orca;1 or 2;"Stationary;Impulse;Harmonic";Watkins
+437;93001008;93001008;93001008.wav;93001008.txt;21/04/1993;21-Apr-1993;0.608;60600;WAW;Dominica;Stenella attenuata;;Harmonic;Watkins
+438;9300100D;9300100D;9300100D.wav;9300100D.txt;21/04/1993;21-Apr-1993;0.826;60600;WAW;Dominica;Stenella attenuata;;Harmonic;Watkins
+439;9300100H;9300100H;9300100H.wav;9300100H.txt;17/10/1990;17-oct-90;0.273;60600;WAW;;Stenella attenuata;40  on tape;"Stationary;Harmonic";Watkins
+440;93570017;93570017;93570017.wav;93570017.txt;24/04/1993;24-Apr-1993;7.645;81600;Peter Tyack;Dominica;Physeter catodon;2;"Stationary;Impulse";Watkins
+441;9357001A;9357001A;9357001A.wav;9357001A.txt;24/04/1993;24-Apr-1993;8.524;81600;Peter Tyack;Dominica;Physeter catodon;1;"Stationary;Impulse";Watkins
+442;94004004;94004004;94004004.wav;94004004.txt;05/05/1994;05-May-1994;0.592;60600;WAW;Dominica;Physeter catodon;2;Impulse;Watkins
+443;94004005;94004005;94004005.wav;94004005.txt;05/05/1994;05-May-1994;0.41;60600;WAW;Dominica;Physeter catodon;1;Impulse;Watkins
+444;9400400C_1;9400400C;9400400C_1.wav;9400400C_1.txt;05/05/1994;05-May-1994;0.524;60600;WAW;Dominica;Physeter catodon;3;Impulse;Watkins
+445;9400400C_2;9400400C;9400400C_2.wav;9400400C_2.txt;05/05/1994;05-May-1994;0.078;60600;WAW;Dominica;Physeter catodon;3;Impulse;Watkins
+446;94006003;94006003;94006003.wav;94006003.txt;06/05/1994;06-May-1994;0.71;80000;WAW;Dominica;Stenella attenuata;2;Harmonic;Watkins
+447;94006004;94006004;94006004.wav;94006004.txt;06/05/1994;06-May-1994;0.726;80000;WAW;Dominica;Stenella attenuata;2;Harmonic;Watkins
+448;94006005;94006005;94006005.wav;94006005.txt;06/05/1994;06-May-1994;0.304;80000;WAW;Dominica;Stenella attenuata;3;Harmonic;Watkins
+449;94008008;94008008;94008008.wav;94008008.txt;07/05/1994;07-May-1994;0.613;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+450;9400800U;9400800U;9400800U.wav;9400800U.txt;07/05/1994;07-May-1994;0.883;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+451;9400800V;9400800V;9400800V.wav;9400800V.txt;07/05/1994;07-May-1994;0.421;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+452;9400800W;9400800W;9400800W.wav;9400800W.txt;07/05/1994;07-May-1994;0.993;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+453;94008010;94008010;94008010.wav;94008010.txt;07/05/1994;07-May-1994;0.372;80000;WAW;Dominica;Stenella attenuata;4+;"Impulse;Harmonic";Watkins
+454;94008011_1;94008011;94008011_1.wav;94008011_1.txt;07/05/1994;07-May-1994;0.144;80000;WAW;Dominica;Stenella attenuata;5+;Harmonic;Watkins
+455;94008011_2;94008011;94008011_2.wav;94008011_2.txt;07/05/1994;07-May-1994;0.361;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+456;94008017;94008017;94008017.wav;94008017.txt;07/05/1994;07-May-1994;1.016;80000;WAW;Dominica;Stenella attenuata;4+;"Impulse;Harmonic";Watkins
+457;9400801H;9400801H;9400801H.wav;9400801H.txt;07/05/1994;07-May-1994;0.833;80000;WAW;Dominica;Stenella attenuata;4+;"Impulse;Harmonic";Watkins
+458;9400801I;9400801I;9400801I.wav;9400801I.txt;07/05/1994;07-May-1994;0.497;80000;WAW;Dominica;Stenella attenuata;4+;"Impulse;Harmonic";Watkins
+459;9400801R;9400801R;9400801R.wav;9400801R.txt;07/05/1994;07-May-1994;1.258;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+460;9400801U;9400801U;9400801U.wav;9400801U.txt;07/05/1994;07-May-1994;1.085;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+461;9400802D_1;9400802D;9400802D_1.wav;9400802D_1.txt;07/05/1994;07-May-1994;0.309;80000;WAW;Dominica;Stenella attenuata;5+;Impulse;Watkins
+462;9400802D_2;9400802D;9400802D_2.wav;9400802D_2.txt;07/05/1994;07-May-1994;0.54;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+463;9400805S_1;9400805S;9400805S_1.wav;9400805S_1.txt;07/05/1994;07-May-1994;0.628;148100;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+464;9400805S_2;9400805S;9400805S_2.wav;9400805S_2.txt;07/05/1994;07-May-1994;0.782;148100;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+465;94008060_1;94008060;94008060_1.wav;94008060_1.txt;07/05/1994;07-May-1994;0.36;148100;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+466;94008060_2;94008060;94008060_2.wav;94008060_2.txt;07/05/1994;07-May-1994;0.372;148100;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+467;94008060_3;94008060;94008060_3.wav;94008060_3.txt;07/05/1994;07-May-1994;0.465;148100;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+468;94008060_4;94008060;94008060_4.wav;94008060_4.txt;07/05/1994;07-May-1994;0.441;148100;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+469;94008060_5;94008060;94008060_5.wav;94008060_5.txt;07/05/1994;07-May-1994;0.651;148100;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+470;9400807P;9400807P;9400807P.wav;9400807P.txt;07/05/1994;07-May-1994;1.184;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+471;9400807Q;9400807Q;9400807Q.wav;9400807Q.txt;07/05/1994;07-May-1994;0.775;80000;WAW;Dominica;Stenella attenuata;5+;Harmonic;Watkins
+472;9400807R;9400807R;9400807R.wav;9400807R.txt;07/05/1994;07-May-1994;0.876;80000;WAW;Dominica;Stenella attenuata;5+;Harmonic;Watkins
+473;9400807S;9400807S;9400807S.wav;9400807S.txt;07/05/1994;07-May-1994;1.011;80000;WAW;Dominica;Stenella attenuata;5+;Harmonic;Watkins
+474;9400807T;9400807T;9400807T.wav;9400807T.txt;07/05/1994;07-May-1994;0.85;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+475;9400807U;9400807U;9400807U.wav;9400807U.txt;07/05/1994;07-May-1994;0.88;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+476;9400807V;9400807V;9400807V.wav;9400807V.txt;07/05/1994;07-May-1994;0.731;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+477;9400807X;9400807X;9400807X.wav;9400807X.txt;07/05/1994;07-May-1994;0.603;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+478;9400807Y;9400807Y;9400807Y.wav;9400807Y.txt;07/05/1994;07-May-1994;0.847;80000;WAW;Dominica;Stenella attenuata;5+;"Stationary;Impulse;Harmonic";Watkins
+479;94008081;94008081;94008081.wav;94008081.txt;07/05/1994;07-May-1994;1.041;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+480;94008082;94008082;94008082.wav;94008082.txt;07/05/1994;07-May-1994;0.778;80000;WAW;Dominica;Stenella attenuata;5+;"Stationary;Harmonic";Watkins
+481;94008085;94008085;94008085.wav;94008085.txt;07/05/1994;07-May-1994;0.851;80000;WAW;Dominica;Stenella attenuata;5+;"Impulse;Harmonic";Watkins
+482;94008087;94008087;94008087.wav;94008087.txt;07/05/1994;07-May-1994;0.731;80000;WAW;Dominica;Stenella attenuata;5+;"Stationary;Impulse;Harmonic";Watkins
+483;9750000S;9750000S;9750000S.wav;9750000S.txt;12/02/1997;12-Feb-1997;1.784;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+484;97501009;97501009;97501009.wav;97501009.txt;13/02/1997;13-Feb-1997;0.672;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;"Stationary;Harmonic";Watkins
+485;97503007;97503007;97503007.wav;97503007.txt;16/02/1997;16-Feb-1997;0.427;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+486;9750300I_1;9750300I;9750300I_1.wav;9750300I_1.txt;16/02/1997;16-Feb-1997;0.218;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+487;9750300I_2;9750300I;9750300I_2.wav;9750300I_2.txt;16/02/1997;16-Feb-1997;0.584;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+488;9750300N_1;9750300N;9750300N_1.wav;9750300N_1.txt;16/02/1997;16-Feb-1997;0.202;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+489;9750300N_2;9750300N;9750300N_2.wav;9750300N_2.txt;16/02/1997;16-Feb-1997;0.361;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+490;9750300N_3;9750300N;9750300N_3.wav;9750300N_3.txt;16/02/1997;16-Feb-1997;0.546;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+491;9750300N_4;9750300N;9750300N_4.wav;9750300N_4.txt;16/02/1997;16-Feb-1997;0.158;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+492;9750300N_5;9750300N;9750300N_5.wav;9750300N_5.txt;16/02/1997;16-Feb-1997;0.211;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+493;9750300N_6;9750300N;9750300N_6.wav;9750300N_6.txt;16/02/1997;16-Feb-1997;0.458;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Impulse;Watkins
+494;9750300N_7;9750300N;9750300N_7.wav;9750300N_7.txt;16/02/1997;16-Feb-1997;0.687;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+495;9750300N_8;9750300N;9750300N_8.wav;9750300N_8.txt;16/02/1997;16-Feb-1997;1.418;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+496;9750300N_9;9750300N;9750300N_9.wav;9750300N_9.txt;16/02/1997;16-Feb-1997;0.51;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+497;9750300Q;9750300Q;9750300Q.wav;9750300Q.txt;16/02/1997;16-Feb-1997;1.064;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+498;9750300V_1;9750300V;9750300V_1.wav;9750300V_1.txt;16/02/1997;16-Feb-1997;0.741;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Other;Watkins
+499;9750300V_2;9750300V;9750300V_2.wav;9750300V_2.txt;16/02/1997;16-Feb-1997;0.596;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+500;9750300V_3;9750300V;9750300V_3.wav;9750300V_3.txt;16/02/1997;16-Feb-1997;0.501;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+501;9750300V_4;9750300V;9750300V_4.wav;9750300V_4.txt;16/02/1997;16-Feb-1997;0.94;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Impulse;Watkins
+502;9750300Z;9750300Z;9750300Z.wav;9750300Z.txt;16/02/1997;16-Feb-1997;1.488;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+503;97503018;97503018;97503018.wav;97503018.txt;16/02/1997;16-Feb-1997;0.974;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+504;9750301L_1;9750301L;9750301L_1.wav;9750301L_1.txt;16/02/1997;16-Feb-1997;0.148;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+505;9750301L_2;9750301L;9750301L_2.wav;9750301L_2.txt;16/02/1997;16-Feb-1997;0.233;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+506;9750301L_3;9750301L;9750301L_3.wav;9750301L_3.txt;16/02/1997;16-Feb-1997;0.218;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+507;9750301L_4;9750301L;9750301L_4.wav;9750301L_4.txt;16/02/1997;16-Feb-1997;0.358;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+508;9750301M;9750301M;9750301M.wav;9750301M.txt;16/02/1997;16-Feb-1997;0.46;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+509;9750301O;9750301O;9750301O.wav;9750301O.txt;16/02/1997;16-Feb-1997;0.581;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+510;9750301Q;9750301Q;9750301Q.wav;9750301Q.txt;16/02/1997;16-Feb-1997;1.419;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+511;9750400C_1;9750400C;9750400C_1.wav;9750400C_1.txt;18/02/1997;18-Feb-1997;0.277;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+512;9750400C_2;9750400C;9750400C_2.wav;9750400C_2.txt;18/02/1997;18-Feb-1997;0.908;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+513;9750400J;9750400J;9750400J.wav;9750400J.txt;18/02/1997;18-Feb-1997;1.27;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+514;9750400V;9750400V;9750400V.wav;9750400V.txt;18/02/1997;18-Feb-1997;1.797;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+515;9761900T_1;9761900T;9761900T_1.wav;9761900T_1.txt;21/02/1997;21-Feb-1997;0.695;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+516;9761900T_2;9761900T;9761900T_2.wav;9761900T_2.txt;21/02/1997;21-Feb-1997;0.251;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+517;97619015;97619015;97619015.wav;97619015.txt;21/02/1997;21-Feb-1997;0.573;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
+518;9769201Q;9769201Q;9769201Q.wav;9769201Q.txt;;10-June-1997;1.004;21900;FWKF;Oregon Coastal Aquarium, Newport, OR;Orcinus orca;1;Harmonic;Watkins
