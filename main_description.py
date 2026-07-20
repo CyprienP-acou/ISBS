@@ -14,7 +14,7 @@ import multiprocessing
 import unicodedata
 import re
 from concurrent.futures import ProcessPoolExecutor, as_completed
-from description_tsv_test import description
+from description_tsv import description
 import fct
 
 # === CONFIGURATION DES MODES ===
