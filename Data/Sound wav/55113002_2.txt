@@ -1,0 +1,10 @@
+Record name: 55113002_2
+Date of registration: 30-Apr-1953
+Recording duration: 1.716
+Sampling frequency: 14900
+Author: Frank Watlington
+Location of registration: St. David's Island, Bermuda
+Registered species: Megaptera novaeangliae
+Number of individuals: 1
+Vocalization class: WHI [FLA] MUL NON ISO
+Sound type: Harmonic

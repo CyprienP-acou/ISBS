@@ -1,0 +1,10 @@
+Record name: 72009004_2
+Date of registration: 6-Aug-1972
+Recording duration: 0.645
+Sampling frequency: 40960
+Author: WAW
+Location of registration: Delaware
+Registered species: Physeter catodon
+Number of individuals: 4
+Vocalization class: NR
+Sound type: Impulse

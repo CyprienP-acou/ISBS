@@ -1,0 +1,10 @@
+Record name: 84014001
+Date of registration: 20-Mar-1984
+Recording duration: 0.71
+Sampling frequency: 40960
+Author: WAW
+Location of registration: N end of Dominica
+Registered species: Physeter catodon
+Number of individuals: 3
+Vocalization class: NR
+Sound type: Impulse

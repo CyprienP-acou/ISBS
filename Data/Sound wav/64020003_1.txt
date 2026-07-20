@@ -1,0 +1,10 @@
+Record name: 64020003_1
+Date of registration: 16-Aug-1964
+Recording duration: 0.596
+Sampling frequency: 20480
+Author: WAW
+Location of registration: Vancouver, British Columbia
+Registered species: Orcinus orca
+Number of individuals: 1
+Vocalization class: NR
+Sound type: Harmonic

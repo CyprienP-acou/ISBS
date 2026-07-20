@@ -1,0 +1,9 @@
+Record name: 62031001
+Date of registration: 17-Sep-1962
+Recording duration: 1.417
+Sampling frequency: 81920
+Author: WES
+Registered species: Physeter catodon
+Number of individuals: 2
+Vocalization class: NR
+Sound type: Impulse

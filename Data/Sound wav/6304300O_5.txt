@@ -1,0 +1,10 @@
+Record name: 6304300O_5
+Date of registration: 1963
+Recording duration: 1.706
+Sampling frequency: 14900
+Author: Frank Watlington
+Location of registration: Castle Harbour, Bermuda
+Registered species: Megaptera novaeangliae
+Number of individuals: 1
+Vocalization class: NR
+Sound type: Harmonic

@@ -1,0 +1,10 @@
+Record name: 5600600D
+Date of registration: 31-Mar-1956
+Recording duration: 0.768
+Sampling frequency: 60600
+Author: WES
+Location of registration: Top Deck at Marine Land of the Pacific, San Diego, California
+Registered species: Tursiops truncatus
+Number of individuals: 1
+Vocalization class: NR
+Sound type: Harmonic

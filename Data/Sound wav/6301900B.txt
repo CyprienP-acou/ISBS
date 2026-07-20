@@ -1,0 +1,10 @@
+Record name: 6301900B
+Date of registration: 26-Mar-1963
+Recording duration: 1.41
+Sampling frequency: 5120
+Author: Vernon Coleman
+Location of registration: Argus Island, Bermuda
+Registered species: Megaptera novaeangliae
+Number of individuals: 1
+Vocalization class: NR
+Sound type: Harmonic

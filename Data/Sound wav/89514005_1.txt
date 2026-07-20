@@ -1,0 +1,10 @@
+Record name: 89514005_1
+Date of registration: 22-Jun-1989
+Recording duration: 0.267
+Sampling frequency: 81920
+Author: Laela Sayigh
+Location of registration: Sarasota, Florida
+Registered species: Tursiops truncatus
+Number of individuals: 1
+Vocalization class: NR
+Sound type: Harmonic

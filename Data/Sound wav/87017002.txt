@@ -1,0 +1,10 @@
+Record name: 87017002
+Date of registration: 29-Apr-1987
+Recording duration: 3.0
+Sampling frequency: 40960
+Author: WAW
+Location of registration: Dominica Is
+Registered species: Physeter catodon
+Number of individuals: 5
+Vocalization class: NR
+Sound type: Impulse

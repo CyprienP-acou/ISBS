@@ -1,0 +1,10 @@
+Record name: 83002001
+Date of registration: Aug-1982
+Recording duration: 0.636
+Sampling frequency: 5120
+Author: William Dawbin
+Location of registration: Warmwarnbool, Australia
+Registered species: Eubalaena australis
+Number of individuals: 1
+Vocalization class: NR
+Sound type: Harmonic

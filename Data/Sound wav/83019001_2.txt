@@ -1,0 +1,10 @@
+Record name: 83019001_2
+Date of registration: 9-Nov-1983
+Recording duration: 0.044
+Sampling frequency: 40960
+Author: WAW
+Location of registration: Bequia
+Registered species: Physeter catodon
+Number of individuals: 6
+Vocalization class: NR
+Sound type: Impulse

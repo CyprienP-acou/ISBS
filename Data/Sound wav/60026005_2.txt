@@ -1,0 +1,10 @@
+Record name: 60026005_2
+Date of registration: 21-Dec-1960
+Recording duration: 1.226
+Sampling frequency: 40960
+Author: WAW
+Location of registration: 80 mi. south of Martha's Vineyard, Massachusetts
+Registered species: Orcinus orca
+Number of individuals: 1
+Vocalization class: NR
+Sound type: Harmonic

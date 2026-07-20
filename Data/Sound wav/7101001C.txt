@@ -1,0 +1,10 @@
+Record name: 7101001C
+Date of registration: 13-May-1971
+Recording duration: 1.064
+Sampling frequency: 80000
+Author: WAW
+Location of registration: Kealakekua Bay, Hawaii
+Registered species: Stenella longirostris
+Number of individuals: 10.0
+Vocalization class: NR
+Sound type: Impulse & Harmonic

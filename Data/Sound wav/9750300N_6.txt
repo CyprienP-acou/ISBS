@@ -1,0 +1,10 @@
+Record name: 9750300N_6
+Date of registration: 16-Feb-1997
+Recording duration: 0.458
+Sampling frequency: 21900
+Author: FWKF
+Location of registration: Oregon Coastal Aquarium, Newport, OR
+Registered species: Orcinus orca
+Number of individuals: 1
+Vocalization class: NR
+Sound type: Impulse

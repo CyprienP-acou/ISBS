@@ -1,0 +1,10 @@
+Record name: 6400501D_1
+Date of registration: 5-May-1963
+Recording duration: 0.274
+Sampling frequency: 55500
+Author: David Waller
+Location of registration: Costa Rica
+Registered species: Stenella attenuata
+Number of individuals: 20
+Vocalization class: NR
+Sound type: Harmonic

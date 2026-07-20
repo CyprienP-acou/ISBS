@@ -1,0 +1,10 @@
+Record name: 9400400C_2
+Date of registration: 05-May-1994
+Recording duration: 0.078
+Sampling frequency: 60600
+Author: WAW
+Location of registration: Dominica
+Registered species: Physeter catodon
+Number of individuals: 3
+Vocalization class: NR
+Sound type: Impulse
